@@ -1,0 +1,45 @@
+# API-based evaluation configuration
+# Use this when running against OpenAI-compatible API endpoints
+
+models:
+  - name: "XiaomiMiMo/MiMo-7B-RL"
+    backend: "api"
+    display_name: "MiMo-7B-RL"
+    params:
+      api_base: "http://localhost:8000/v1"
+      api_key_env: "VLLM_API_KEY"
+      max_tokens: 2048
+      temperature: 0.0
+
+  - name: "gpt-4o-mini"
+    backend: "api"
+    display_name: "GPT-4o-mini"
+    params:
+      api_base: "https://api.openai.com/v1"
+      api_key_env: "OPENAI_API_KEY"
+      max_tokens: 2048
+      temperature: 0.0
+
+  - name: "claude-3-5-haiku-20241022"
+    backend: "api"
+    display_name: "Claude-3.5-Haiku"
+    params:
+      api_base: "https://api.anthropic.com/v1"
+      api_key_env: "ANTHROPIC_API_KEY"
+      max_tokens: 2048
+      temperature: 0.0
+
+benchmarks:
+  - name: "math"
+    enabled: true
+  - name: "code"
+    enabled: true
+  - name: "logic"
+    enabled: true
+  - name: "reasoning"
+    enabled: true
+
+output:
+  dir: "results/"
+  format: "json"
+  save_responses: true

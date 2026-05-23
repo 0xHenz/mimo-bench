@@ -1,0 +1,47 @@
+{
+  "run_id": "eval_20250520_mimo7b_full",
+  "timestamp": "2025-05-20T14:32:18Z",
+  "model": "XiaomiMiMo/MiMo-7B-RL",
+  "display_name": "MiMo-7B-RL",
+  "benchmarks": [
+    {
+      "benchmark_name": "math_reasoning",
+      "total_problems": 15,
+      "correct": 13,
+      "accuracy": 0.867,
+      "avg_latency_ms": 1842.3,
+      "median_latency_ms": 1756.1,
+      "total_tokens": 28450
+    },
+    {
+      "benchmark_name": "code_reasoning",
+      "total_problems": 12,
+      "correct": 10,
+      "accuracy": 0.833,
+      "avg_latency_ms": 2103.7,
+      "median_latency_ms": 1989.4,
+      "total_tokens": 31200
+    },
+    {
+      "benchmark_name": "logic_reasoning",
+      "total_problems": 12,
+      "correct": 10,
+      "accuracy": 0.833,
+      "avg_latency_ms": 1654.2,
+      "median_latency_ms": 1598.8,
+      "total_tokens": 24100
+    },
+    {
+      "benchmark_name": "general_reasoning",
+      "total_problems": 15,
+      "correct": 13,
+      "accuracy": 0.867,
+      "avg_latency_ms": 1523.6,
+      "median_latency_ms": 1487.2,
+      "total_tokens": 22800
+    }
+  ],
+  "overall_accuracy": 0.852,
+  "total_problems": 54,
+  "total_correct": 46
+}

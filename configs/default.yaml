@@ -1,0 +1,64 @@
+# MiMo-Bench Configuration
+# Benchmark suite for evaluating LLM reasoning capabilities
+
+# Models to evaluate
+models:
+  - name: "XiaomiMiMo/MiMo-7B-RL"
+    backend: "local-vllm"
+    display_name: "MiMo-7B-RL"
+    params:
+      max_new_tokens: 2048
+      temperature: 0.0
+
+  - name: "Qwen/Qwen2.5-7B-Instruct"
+    backend: "local-vllm"
+    display_name: "Qwen2.5-7B"
+    params:
+      max_new_tokens: 2048
+      temperature: 0.0
+
+  - name: "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+    backend: "local-vllm"
+    display_name: "DeepSeek-R1-7B"
+    params:
+      max_new_tokens: 2048
+      temperature: 0.0
+
+  - name: "meta-llama/Llama-3.1-8B-Instruct"
+    backend: "local-vllm"
+    display_name: "Llama-3.1-8B"
+    params:
+      max_new_tokens: 2048
+      temperature: 0.0
+
+# Benchmarks to run
+benchmarks:
+  - name: "math"
+    enabled: true
+    max_problems: null  # null = all problems
+
+  - name: "code"
+    enabled: true
+    max_problems: null
+
+  - name: "logic"
+    enabled: true
+    max_problems: null
+
+  - name: "reasoning"
+    enabled: true
+    max_problems: null
+
+# Output settings
+output:
+  dir: "results/"
+  format: "json"
+  save_responses: true
+  generate_report: true
+
+# Evaluation settings
+evaluation:
+  num_workers: 1
+  retry_on_error: true
+  max_retries: 3
+  timeout_seconds: 120

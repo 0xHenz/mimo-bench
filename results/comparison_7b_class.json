@@ -1,0 +1,38 @@
+{
+  "run_id": "eval_20250520_comparison",
+  "timestamp": "2025-05-20T16:45:22Z",
+  "comparison": [
+    {
+      "model": "MiMo-7B-RL",
+      "math_reasoning": 0.867,
+      "code_reasoning": 0.833,
+      "logic_reasoning": 0.833,
+      "general_reasoning": 0.867,
+      "overall": 0.852
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "math_reasoning": 0.733,
+      "code_reasoning": 0.750,
+      "logic_reasoning": 0.750,
+      "general_reasoning": 0.800,
+      "overall": 0.759
+    },
+    {
+      "model": "DeepSeek-R1-Distill-7B",
+      "math_reasoning": 0.800,
+      "code_reasoning": 0.750,
+      "logic_reasoning": 0.750,
+      "general_reasoning": 0.800,
+      "overall": 0.778
+    },
+    {
+      "model": "Llama-3.1-8B-Instruct",
+      "math_reasoning": 0.667,
+      "code_reasoning": 0.667,
+      "logic_reasoning": 0.667,
+      "general_reasoning": 0.733,
+      "overall": 0.685
+    }
+  ]
+}
